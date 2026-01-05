@@ -1,0 +1,9 @@
+# Build artifacts
+firmware_sim
+*.o
+
+# Simulated flash storage
+flash.bin
+
+# Editor files
+.vscode/
